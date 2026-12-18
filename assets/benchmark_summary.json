@@ -1,0 +1,61 @@
+{
+  "willems_verification": {
+    "hankel_built": true,
+    "pe_rank": 32,
+    "expected_rank": 32,
+    "max_12step_prediction_error": 2.8024456019681843e-10
+  },
+  "tabula_rasa": {
+    "green_eaten": 16,
+    "green_total": 16,
+    "green_pct": 100.0,
+    "red_eaten": 1,
+    "wall_hits": 2,
+    "score": 135.0,
+    "steps": 731,
+    "completed": true,
+    "elapsed_s": 4.291143184993416,
+    "avg_step_ms": 5.8702369151756715,
+    "hankel_built": true,
+    "hankel_pe_rank": 32,
+    "hankel_expected_rank": 32,
+    "hankel_cols": 118,
+    "theta_hat": [
+      9.999375039060057,
+      -14.985014985014985,
+      -4.997501249375312
+    ]
+  },
+  "benchmark_summary": {
+    "deepc": {
+      "green_pct_mean": 100.0,
+      "green_pct_min": 100.0,
+      "completion_rate": 100.0,
+      "red_eaten_mean": 0.0,
+      "wall_hits_mean": 0.5,
+      "score_mean": 157.5,
+      "steps_mean": 580.3,
+      "avg_step_ms": 6.40649355105135
+    },
+    "pd": {
+      "green_pct_mean": 86.875,
+      "green_pct_min": 68.75,
+      "completion_rate": 20.0,
+      "red_eaten_mean": 0.4,
+      "wall_hits_mean": 0.3,
+      "score_mean": 131.5,
+      "steps_mean": 843.4,
+      "avg_step_ms": 5.868747850002224
+    },
+    "apf": {
+      "green_pct_mean": 33.125,
+      "green_pct_min": 0.0,
+      "completion_rate": 0.0,
+      "red_eaten_mean": 0.3,
+      "wall_hits_mean": 2.0,
+      "score_mean": 38.5,
+      "steps_mean": 850.0,
+      "avg_step_ms": 0.3893180263488937
+    }
+  }
+}
